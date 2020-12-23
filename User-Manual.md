@@ -41,7 +41,9 @@ To run the app from the macOS Terminal, open the food_truck_app directory in the
 ### Browse Map
 One main feature of UniTrucks is that the user is able to view a map of University City and interact with it by zooming in and out, and changing their location by dragging their finger across the screen. In addition to this, the food trucks are represented on the map using markers that when pressed display the name and location of the food truck.
 
-
+<div float:left align="center">
+<img src="Screenshots/
+<\div>
 
 ### Change Map Type
 
