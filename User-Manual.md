@@ -41,30 +41,27 @@ To run the app from the macOS Terminal, open the food_truck_app directory in the
 ### Browse Map
 One main feature of UniTrucks is that the user is able to view a map of University City and interact with it by zooming in and out, and changing their location by dragging their finger across the screen. In addition to this, the food trucks are represented on the map using markers that when pressed display the name and location of the food truck.
 
-<div float:left align="center">   <img src="uploads/0968c5d8b0083a53dec0cb7f8c50779c/Simulator_Screen_Shot_-_iPhone_11_-_2020-06-05_at_23.17.28.png" alt="drawing" width="300" hspace="20"/> </div>
-<div float:left align="center">   <img align="center" src="uploads/1173725b44586885ab5152ca22ee2342/Simulator_Screen_Shot_-_iPhone_11_-_2020-06-05_at_23.17.41.png" width="300" hspace="20"/> </div>
+
 
 ### Change Map Type
 
 Another feature of the app is the ability to change the way the map is shown on the app. Users have the ability to choose between the default display and satellite view by pressing the button in the top right corner of the home screen.
 
-<div float:left align="center">   <img src="uploads/0968c5d8b0083a53dec0cb7f8c50779c/Simulator_Screen_Shot_-_iPhone_11_-_2020-06-05_at_23.17.28.png" alt="drawing" width="300" hspace="20"/> </div>
-<div float:left align="center">   <img src="uploads/2d6a65514d7f6694ce0ebac15f3a3bcd/Simulator_Screen_Shot_-_iPhone_11_-_2020-06-05_at_23.17.51.png
-" alt="drawing" width="300" hspace="20"/> </div>
+
 
 
 ### Browse Food Options
 
 If the user presses the button in the top left corner of the screen, the user will then be taken to a page that shows a list of all of the food trucks that our app services.
 
-<div float:left align="center">   <img src="uploads/97d389e224cf2080ca7f5abb6f46e7e3/Simulator_Screen_Shot_-_iPhone_11_-_2020-06-05_at_23.17.57.png" alt="drawing" width="300" hspace="20"/> </div>
+
 
 
 ### View Food Truck Menus
 
 If a user presses any of the food trucks on the aforementioned page that lists the food trucks, they will then be taken to another screen that shows the menu for that food truck.
 
-<div float:left align="center">   <img src="uploads/f6c364d87735e67bd30c09352bd979ab/Simulator_Screen_Shot_-_iPhone_11_-_2020-06-05_at_23.18.09.png" alt="drawing" width="300" hspace="20"/> </div>
+
 
 
 
